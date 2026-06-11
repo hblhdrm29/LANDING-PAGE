@@ -1,0 +1,142 @@
+/* ═══════════════════════════════════════════════════════════════
+   AURA MINERALS — Global Stylesheet
+   Theme tokens via [data-theme] attribute on <html>
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Dark Theme (default) ──────────────────────────────────── */
+:root,
+[data-theme="dark"] {
+  --bg-primary:       #121212;
+  --bg-secondary:     #1e1e1e;
+  --bg-card:          #252525;
+  --text-primary:     #f5f5f5;
+  --text-secondary:   #aaaaaa;
+  --accent-gold:      #ffb300;
+  --accent-gold-hover:#ff9d00;
+  --border-color:     #333333;
+  --shadow-color:     rgba(0, 0, 0, 0.6);
+  --input-bg:         #1e1e1e;
+  --navbar-bg:        rgba(18, 18, 18, 0.92);
+  --hero-overlay:     rgba(0, 0, 0, 0.55);
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* ─── Light Theme ───────────────────────────────────────────── */
+[data-theme="light"] {
+  --bg-primary:       #f7f4ef;
+  --bg-secondary:     #eee9e0;
+  --bg-card:          #ffffff;
+  --text-primary:     #1a1610;
+  --text-secondary:   #5a5248;
+  --accent-gold:      #c17f00;
+  --accent-gold-hover:#a06800;
+  --border-color:     #d4c9b8;
+  --shadow-color:     rgba(0, 0, 0, 0.12);
+  --input-bg:         #ffffff;
+  --navbar-bg:        rgba(247, 244, 239, 0.92);
+  --hero-overlay:     rgba(20, 14, 5, 0.45);
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* ─── Smooth theme transition ───────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent-gold);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+a:hover {
+  color: var(--accent-gold-hover);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ─── Typography ────────────────────────────────────────────── */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.5rem; color: var(--accent-gold); }
+h3 { font-size: 1.5rem; }
+
+/* ─── Buttons ───────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: var(--font-main);
+  letter-spacing: 0.02em;
+  transition:
+    background-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  background-color: var(--accent-gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 179, 0, 0.35);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--accent-gold);
+  border: 2px solid var(--accent-gold);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent-gold);
+  color: var(--bg-primary);
+}
+
+/* ─── Section baseline ──────────────────────────────────────── */
+section {
+  padding: 5rem 0;
+}
+
+/* ─── Responsive typography ─────────────────────────────────── */
+@media (max-width: 768px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  section { padding: 3rem 0; }
+}

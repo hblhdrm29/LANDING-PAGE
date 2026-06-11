@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B7355"/>
+      <stop offset="100%" stop-color="#6B5344"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Mine/Factory Icon -->
+  <g>
+    <!-- Warehouse structure -->
+    <rect x="8" y="28" width="48" height="24" rx="2" fill="url(#mineGrad)" opacity="0.8"/>
+    
+    <!-- Roof -->
+    <polygon points="8,28 32,12 56,28" fill="url(#mineGrad)"/>
+    
+    <!-- Door -->
+    <rect x="24" y="36" width="16" height="16" rx="1" fill="#5a4a39"/>
+    
+    <!-- Windows -->
+    <circle cx="16" cy="38" r="2.5" fill="#d4a574"/>
+    <circle cx="48" cy="38" r="2.5" fill="#d4a574"/>
+    <circle cx="16" cy="46" r="2.5" fill="#d4a574"/>
+    <circle cx="48" cy="46" r="2.5" fill="#d4a574"/>
+    
+    <!-- Smokestack -->
+    <rect x="28" y="6" width="8" height="10" rx="2" fill="#8B7355"/>
+    <circle cx="32" cy="4" r="3" fill="#a89968" opacity="0.6"/>
+  </g>
+</svg>

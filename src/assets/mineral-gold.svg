@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Gold gradient - luxury metallic -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff9c4"/>
+      <stop offset="25%" stop-color="#ffd54f"/>
+      <stop offset="50%" stop-color="#ffb300"/>
+      <stop offset="75%" stop-color="#ffa000"/>
+      <stop offset="100%" stop-color="#ff8f00"/>
+    </linearGradient>
+    <!-- Gold highlight -->
+    <radialGradient id="goldShine" cx="30%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffb300" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Reflection on right edge -->
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb300" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#ffd54f" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad2)"/>
+
+  <!-- Gold ingot/bar -->
+  <g>
+    <!-- Main body - 3D perspective bar -->
+    <polygon points="80,160 320,140 330,280 90,300" fill="url(#goldGrad)"/>
+    
+    <!-- Top surface with gradient -->
+    <polygon points="80,160 320,140 310,160 85,180" fill="#ffe082" opacity="0.8"/>
+    
+    <!-- Left side (darker) -->
+    <polygon points="80,160 85,180 95,300 90,300" fill="#f57f17" opacity="0.6"/>
+    
+    <!-- Right edge highlight -->
+    <polygon points="320,140 330,280 325,285 315,145" fill="url(#goldEdge)"/>
+    
+    <!-- Top shine/reflection -->
+    <ellipse cx="200" cy="150" rx="100" ry="20" fill="url(#goldShine)"/>
+    
+    <!-- Horizontal line detail -->
+    <line x1="85" y1="180" x2="325" y2="160" stroke="#fff9c4" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Bottom shadow -->
+    <ellipse cx="200" cy="310" rx="80" ry="25" fill="#000000" opacity="0.4"/>
+  </g>
+
+  <!-- Decorative sparkles -->
+  <g fill="#ffeb3b" opacity="0.8">
+    <circle cx="150" cy="120" r="3"/>
+    <circle cx="280" cy="110" r="2.5"/>
+    <circle cx="320" cy="200" r="2"/>
+  </g>
+
+  <!-- Text label -->
+  <text x="200" y="360" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffd54f" text-anchor="middle">GOLD BAR</text>
+</svg>

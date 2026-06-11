@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a1a"/>
+      <stop offset="50%" stop-color="#2d4f20"/>
+      <stop offset="100%" stop-color="#3d5a25"/>
+    </linearGradient>
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a4018"/>
+      <stop offset="100%" stop-color="#1a2810"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#ffe082" stop-opacity="0.6"/>
+      <stop offset="60%" stop-color="#ffd54f" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffd54f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="treeTop" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#3d7a2a"/>
+      <stop offset="100%" stop-color="#1e4a10"/>
+    </radialGradient>
+    <filter id="treeGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="windmill">
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Sky with green tint (nature/sustainable) -->
+  <rect width="800" height="600" fill="url(#skyGrad)"/>
+  <rect width="800" height="600" fill="url(#sunGlow)"/>
+
+  <!-- Sun / light source -->
+  <circle cx="400" cy="130" r="55" fill="#ffe082" opacity="0.15"/>
+  <circle cx="400" cy="130" r="38" fill="#ffe082" opacity="0.2"/>
+  <circle cx="400" cy="130" r="22" fill="#fff9c4" opacity="0.5"/>
+
+  <!-- Sun rays -->
+  <g stroke="#ffe082" stroke-width="1.5" opacity="0.25">
+    <line x1="400" y1="80" x2="400" y2="55"/>
+    <line x1="432" y1="88" x2="448" y2="68"/>
+    <line x1="448" y1="118" x2="475" y2="110"/>
+    <line x1="440" y1="150" x2="462" y2="160"/>
+    <line x1="368" y1="88" x2="352" y2="68"/>
+    <line x1="352" y1="118" x2="325" y2="110"/>
+    <line x1="360" y1="150" x2="338" y2="160"/>
+    <line x1="400" y1="160" x2="400" y2="185"/>
+  </g>
+
+  <!-- Rolling hills - reclaimed mining land -->
+  <!-- Background hills (far) -->
+  <path d="M 0,350 Q 100,290 200,310 Q 300,330 400,295 Q 500,260 600,285 Q 700,305 800,280 L 800,600 L 0,600 Z" fill="#2a4a1a" opacity="0.7"/>
+  <!-- Mid hills -->
+  <path d="M 0,400 Q 150,355 280,370 Q 400,385 520,360 Q 640,340 800,365 L 800,600 L 0,600 Z" fill="#2d4a20"/>
+  <!-- Foreground ground -->
+  <path d="M 0,480 Q 200,465 400,472 Q 600,478 800,465 L 800,600 L 0,600 Z" fill="url(#groundGrad)"/>
+
+  <!-- Grass texture lines -->
+  <g stroke="#3a6020" stroke-width="1" opacity="0.4">
+    <path d="M 50,470 Q 55,460 50,450"/>
+    <path d="M 60,472 Q 65,462 60,452"/>
+    <path d="M 120,468 Q 125,458 120,448"/>
+    <path d="M 130,470 Q 135,460 130,450"/>
+    <path d="M 200,465 Q 205,455 200,445"/>
+    <path d="M 310,471 Q 315,461 310,451"/>
+    <path d="M 450,468 Q 455,458 450,448"/>
+    <path d="M 560,470 Q 565,460 560,450"/>
+    <path d="M 670,466 Q 675,456 670,446"/>
+    <path d="M 720,470 Q 725,460 720,450"/>
+    <path d="M 780,468 Q 785,458 780,448"/>
+  </g>
+
+  <!-- ═══ WIND TURBINES (clean energy / ESG) ═══════════════════ -->
+  <!-- Turbine 1 (left) -->
+  <g transform="translate(120, 200)">
+    <!-- Tower -->
+    <polygon points="-6,200 6,200 3,0 -3,0" fill="#d0d0d0" opacity="0.85"/>
+    <!-- Nacelle -->
+    <rect x="-10" y="-8" width="20" height="14" rx="3" fill="#e0e0e0" opacity="0.9"/>
+    <!-- Blades -->
+    <g transform-origin="0 0">
+      <path d="M 0,0 Q 5,-50 -2,-90 Q -6,-95 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q 45,28 80,10 Q 88,5 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q -45,22 -78,8 Q -86,3 0,0" fill="#f5f5f5" opacity="0.85"/>
+    </g>
+    <!-- Hub -->
+    <circle cx="0" cy="0" r="5" fill="#aaa"/>
+  </g>
+
+  <!-- Turbine 2 (center, taller) -->
+  <g transform="translate(400, 160)">
+    <polygon points="-7,230 7,230 4,0 -4,0" fill="#d0d0d0" opacity="0.9"/>
+    <rect x="-11" y="-9" width="22" height="16" rx="3" fill="#e0e0e0" opacity="0.9"/>
+    <g transform="rotate(55)">
+      <path d="M 0,0 Q 6,-58 -2,-105 Q -7,-110 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q 50,32 90,12 Q 98,6 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q -50,24 -88,8 Q -96,2 0,0" fill="#f5f5f5" opacity="0.85"/>
+    </g>
+    <circle cx="0" cy="0" r="6" fill="#aaa"/>
+  </g>
+
+  <!-- Turbine 3 (right) -->
+  <g transform="translate(660, 210)">
+    <polygon points="-6,195 6,195 3,0 -3,0" fill="#d0d0d0" opacity="0.85"/>
+    <rect x="-10" y="-8" width="20" height="14" rx="3" fill="#e0e0e0" opacity="0.9"/>
+    <g transform="rotate(-30)">
+      <path d="M 0,0 Q 5,-48 -2,-88 Q -6,-93 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q 42,26 76,9 Q 84,4 0,0" fill="#f5f5f5" opacity="0.85"/>
+      <path d="M 0,0 Q -42,20 -74,6 Q -82,1 0,0" fill="#f5f5f5" opacity="0.85"/>
+    </g>
+    <circle cx="0" cy="0" r="5" fill="#aaa"/>
+  </g>
+
+  <!-- ═══ REFORESTATION TREES ═══════════════════════════════════ -->
+  <!-- Tree cluster - left group -->
+  <g transform="translate(0, 0)">
+    <!-- Tree 1 -->
+    <rect x="38" y="380" width="8" height="70" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="42" cy="365" rx="28" ry="35" fill="url(#treeTop)"/>
+    <ellipse cx="42" cy="355" rx="20" ry="25" fill="#3d7a2a" opacity="0.7"/>
+    <!-- Tree 2 -->
+    <rect x="75" y="390" width="7" height="60" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="78" cy="375" rx="24" ry="30" fill="#2d6020"/>
+    <ellipse cx="78" cy="367" rx="17" ry="22" fill="#3d7a2a" opacity="0.6"/>
+    <!-- Tree 3 (smaller) -->
+    <rect x="18" y="400" width="6" height="50" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="21" cy="388" rx="20" ry="26" fill="#2d6020"/>
+  </g>
+
+  <!-- Tree cluster - right group -->
+  <g transform="translate(650, 0)">
+    <rect x="35" y="375" width="8" height="75" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="39" cy="360" rx="28" ry="34" fill="url(#treeTop)"/>
+    <ellipse cx="39" cy="350" rx="20" ry="24" fill="#3d7a2a" opacity="0.7"/>
+    <rect x="70" y="385" width="7" height="65" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="73" cy="370" rx="24" ry="32" fill="#2d6020"/>
+    <rect x="10" y="395" width="6" height="55" rx="2" fill="#5a3a1a"/>
+    <ellipse cx="13" cy="383" rx="19" ry="25" fill="#2d6020"/>
+  </g>
+
+  <!-- Young sapling row (reforestation detail) -->
+  <g stroke="#3a6020" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M 200,470 L 200,455 M 200,455 Q 195,448 188,445 M 200,455 Q 205,448 212,445"/>
+    <path d="M 240,472 L 240,457 M 240,457 Q 235,450 228,447 M 240,457 Q 245,450 252,447"/>
+    <path d="M 280,470 L 280,455 M 280,455 Q 275,448 268,445 M 280,455 Q 285,448 292,445"/>
+    <path d="M 500,468 L 500,453 M 500,453 Q 495,446 488,443 M 500,453 Q 505,446 512,443"/>
+    <path d="M 540,471 L 540,456 M 540,456 Q 535,449 528,446 M 540,456 Q 545,449 552,446"/>
+  </g>
+
+  <!-- ═══ SOLAR PANELS (ESG energy) ════════════════════════════ -->
+  <g transform="translate(300, 415)">
+    <!-- Panel rows -->
+    <g fill="#1a3a6a" stroke="#2a5a9a" stroke-width="0.8">
+      <rect x="0" y="0" width="45" height="28" rx="1" transform="skewY(-8)"/>
+      <rect x="50" y="0" width="45" height="28" rx="1" transform="skewY(-8)"/>
+      <rect x="100" y="0" width="45" height="28" rx="1" transform="skewY(-8)"/>
+      <!-- Panel grid lines -->
+      <line x1="15" y1="0" x2="15" y2="28" stroke="#2a5a9a" stroke-width="0.5" transform="skewY(-8)"/>
+      <line x1="30" y1="0" x2="30" y2="28" stroke="#2a5a9a" stroke-width="0.5" transform="skewY(-8)"/>
+      <line x1="65" y1="0" x2="65" y2="28" stroke="#2a5a9a" stroke-width="0.5" transform="skewY(-8)"/>
+      <line x1="80" y1="0" x2="80" y2="28" stroke="#2a5a9a" stroke-width="0.5" transform="skewY(-8)"/>
+    </g>
+    <!-- Reflection glint -->
+    <ellipse cx="22" cy="10" rx="8" ry="4" fill="#60afff" opacity="0.2" transform="skewY(-8)"/>
+    <ellipse cx="72" cy="10" rx="8" ry="4" fill="#60afff" opacity="0.2" transform="skewY(-8)"/>
+    <!-- Support legs -->
+    <line x1="10" y1="28" x2="10" y2="45" stroke="#888" stroke-width="2" transform="skewY(-8)"/>
+    <line x1="35" y1="28" x2="35" y2="45" stroke="#888" stroke-width="2" transform="skewY(-8)"/>
+    <line x1="70" y1="28" x2="70" y2="45" stroke="#888" stroke-width="2" transform="skewY(-8)"/>
+    <line x1="130" y1="28" x2="130" y2="45" stroke="#888" stroke-width="2" transform="skewY(-8)"/>
+  </g>
+
+  <!-- ═══ WATER BODY (river / rehabilitated lake) ═══════════════ -->
+  <ellipse cx="170" cy="450" rx="90" ry="25" fill="#1a4a6a" opacity="0.55"/>
+  <ellipse cx="170" cy="448" rx="85" ry="20" fill="#2060a0" opacity="0.3"/>
+  <!-- Water shine -->
+  <path d="M 110,445 Q 140,440 170,443 Q 200,446 220,443" stroke="#60afff" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Birds in sky (freedom / nature) -->
+  <g fill="none" stroke="#aaa" stroke-width="1.5" opacity="0.5">
+    <path d="M 560,200 Q 568,195 576,200"/>
+    <path d="M 575,192 Q 583,187 591,192"/>
+    <path d="M 590,205 Q 598,200 606,205"/>
+    <path d="M 520,215 Q 528,210 536,215"/>
+  </g>
+
+  <!-- CO2 reduction arrow graphic (decorative) -->
+  <g transform="translate(700, 300)" opacity="0.5">
+    <path d="M 0,60 Q 10,40 20,20 Q 30,5 35,0" stroke="#4caf50" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <polygon points="35,0 28,14 42,14" fill="#4caf50"/>
+    <text x="-15" y="75" font-family="sans-serif" font-size="11" fill="#4caf50">CO₂↓</text>
+  </g>
+
+  <!-- Subtle vignette -->
+  <defs>
+    <radialGradient id="vig2" cx="50%" cy="50%" r="70%">
+      <stop offset="50%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.4"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#vig2)"/>
+</svg>

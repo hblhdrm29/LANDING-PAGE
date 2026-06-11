@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1205"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8a030"/>
+      <stop offset="40%" stop-color="#ffb300"/>
+      <stop offset="100%" stop-color="#8b6410"/>
+    </linearGradient>
+    <linearGradient id="strata1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a4520"/>
+      <stop offset="100%" stop-color="#3a2c0e"/>
+    </linearGradient>
+    <linearGradient id="strata2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d3d28"/>
+      <stop offset="100%" stop-color="#1e2b1a"/>
+    </linearGradient>
+    <linearGradient id="strata3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2810"/>
+      <stop offset="100%" stop-color="#241808"/>
+    </linearGradient>
+    <radialGradient id="oreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb300" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#ff8c00" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff8c00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crystalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#60afff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60afff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="hexClip">
+      <polygon points="400,50 680,200 680,450 400,600 120,450 120,200"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Geological cross-section background (left side) -->
+  <!-- Strata layers -->
+  <rect x="0" y="0" width="380" height="120" fill="#0d1117"/>
+  <rect x="0" y="120" width="380" height="80" fill="url(#strata2)"/>
+  <rect x="0" y="200" width="380" height="100" fill="url(#strata1)"/>
+  <rect x="0" y="300" width="380" height="90" fill="url(#strata3)"/>
+  <rect x="0" y="390" width="380" height="80" fill="#1a1205"/>
+  <rect x="0" y="470" width="380" height="130" fill="#0a0800"/>
+
+  <!-- Strata boundary lines -->
+  <path d="M 0,120 Q 100,115 200,122 Q 300,128 380,120" stroke="#6b5820" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 0,200 Q 80,196 180,203 Q 280,208 380,200" stroke="#4a6040" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 0,300 Q 90,296 190,302 Q 300,307 380,300" stroke="#6b5820" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 0,390 Q 100,387 200,393 Q 290,397 380,390" stroke="#5a4820" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M 0,470 Q 110,466 210,472 Q 310,477 380,470" stroke="#4a3810" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Vein / intrusion fault line -->
+  <path d="M 160,0 Q 180,150 150,300 Q 130,420 170,600" stroke="#ffb300" stroke-width="3" fill="none" opacity="0.2"/>
+  <path d="M 80,200 Q 130,250 170,280 Q 210,310 180,380" stroke="#c8a030" stroke-width="2" fill="none" opacity="0.15"/>
+
+  <!-- Gold ore pockets in strata -->
+  <ellipse cx="95" cy="165" rx="22" ry="14" fill="#ffb300" opacity="0.6" filter="url(#glow)"/>
+  <ellipse cx="260" cy="175" rx="16" ry="10" fill="#ffb300" opacity="0.5" filter="url(#glow)"/>
+  <ellipse cx="310" cy="340" rx="20" ry="12" fill="#ffb300" opacity="0.55" filter="url(#glow)"/>
+  <ellipse cx="120" cy="430" rx="18" ry="11" fill="#c8a030" opacity="0.5" filter="url(#glow)"/>
+  <ellipse cx="200" cy="520" rx="28" ry="16" fill="#ffb300" opacity="0.65" filter="url(#glow)"/>
+
+  <!-- Copper ore pockets -->
+  <ellipse cx="50" cy="320" rx="14" ry="9" fill="#b87333" opacity="0.7" filter="url(#glow)"/>
+  <ellipse cx="330" cy="450" rx="12" ry="8" fill="#b87333" opacity="0.6" filter="url(#glow)"/>
+
+  <!-- Crystal/mineral formations (blue - nickel) -->
+  <ellipse cx="280" cy="240" rx="10" ry="6" fill="#60afff" opacity="0.6" filter="url(#glow)"/>
+  <ellipse cx="70" cy="480" rx="14" ry="8" fill="#60afff" opacity="0.5" filter="url(#glow)"/>
+
+  <!-- Rock texture marks -->
+  <g opacity="0.2" stroke="#8b7040" fill="none" stroke-width="1">
+    <path d="M 30,140 L 55,135 L 45,152"/>
+    <path d="M 190,220 L 215,215 L 205,232"/>
+    <path d="M 100,350 L 125,345 L 115,362"/>
+    <path d="M 240,410 L 265,405 L 255,422"/>
+    <path d="M 350,160 L 365,155 L 358,168"/>
+  </g>
+
+  <!-- Drill core sample illustration (right side) -->
+  <!-- Core sample cylinder -->
+  <g transform="translate(500, 60)">
+    <!-- Core tube shadow -->
+    <ellipse cx="100" cy="480" rx="48" ry="12" fill="#000" opacity="0.3"/>
+    <!-- Core tube body -->
+    <rect x="62" y="30" width="76" height="450" rx="8" fill="#2a2a2a"/>
+    <!-- Core sample material layers inside tube -->
+    <rect x="66" y="34" width="68" height="55" rx="4" fill="#5a4520"/>
+    <rect x="66" y="89" width="68" height="40" rx="0" fill="#2d3d28"/>
+    <rect x="66" y="129" width="68" height="65" rx="0" fill="#4a3810"/>
+    <!-- Gold ore band — bright highlight -->
+    <rect x="66" y="194" width="68" height="25" rx="0" fill="#ffb300" opacity="0.85"/>
+    <rect x="66" y="219" width="68" height="50" rx="0" fill="#3a2c0e"/>
+    <rect x="66" y="269" width="68" height="70" rx="0" fill="#1e2b1a"/>
+    <rect x="66" y="339" width="68" height="45" rx="0" fill="#3a2810"/>
+    <!-- Copper ore band -->
+    <rect x="66" y="384" width="68" height="30" rx="0" fill="#b87333" opacity="0.8"/>
+    <rect x="66" y="414" width="68" height="62" rx="4" fill="#241808"/>
+
+    <!-- Tube highlights (3D cylinder effect) -->
+    <rect x="62" y="30" width="12" height="450" rx="4" fill="#fff" opacity="0.06"/>
+    <rect x="126" y="30" width="12" height="450" rx="4" fill="#000" opacity="0.15"/>
+
+    <!-- Top cap ellipse -->
+    <ellipse cx="100" cy="34" rx="38" ry="10" fill="#3a3a3a"/>
+    <ellipse cx="100" cy="34" rx="34" ry="8" fill="#555"/>
+
+    <!-- Ore glow at gold band -->
+    <ellipse cx="100" cy="207" rx="38" ry="14" fill="#ffb300" opacity="0.25" filter="url(#softGlow)"/>
+
+    <!-- Measurement tick marks on right side -->
+    <g stroke="#aaa" stroke-width="1" opacity="0.4">
+      <line x1="142" y1="80" x2="152" y2="80"/>
+      <line x1="142" y1="130" x2="152" y2="130"/>
+      <line x1="142" y1="200" x2="152" y2="200"/>
+      <line x1="142" y1="270" x2="152" y2="270"/>
+      <line x1="142" y1="340" x2="152" y2="340"/>
+      <line x1="142" y1="410" x2="152" y2="410"/>
+    </g>
+    <!-- Depth labels -->
+    <g font-family="monospace" font-size="10" fill="#888" text-anchor="start">
+      <text x="156" y="84">50m</text>
+      <text x="156" y="134">100m</text>
+      <text x="156" y="204">150m</text>
+      <text x="156" y="274">200m</text>
+      <text x="156" y="344">250m</text>
+      <text x="156" y="414">300m</text>
+    </g>
+
+    <!-- Gold ore label -->
+    <line x1="62" y1="207" x2="30" y2="207" stroke="#ffb300" stroke-width="1.5" opacity="0.7"/>
+    <text x="25" y="211" font-family="sans-serif" font-size="11" fill="#ffb300" text-anchor="end" opacity="0.8">Au vein</text>
+    <!-- Copper label -->
+    <line x1="62" y1="399" x2="30" y2="399" stroke="#b87333" stroke-width="1.5" opacity="0.7"/>
+    <text x="25" y="403" font-family="sans-serif" font-size="11" fill="#b87333" text-anchor="end" opacity="0.8">Cu band</text>
+  </g>
+
+  <!-- Divider line between sections -->
+  <line x1="400" y1="0" x2="400" y2="600" stroke="#ffb300" stroke-width="1" opacity="0.12"/>
+
+  <!-- Floating mineral crystal (decorative, top right) -->
+  <g transform="translate(650, 80)" filter="url(#glow)">
+    <polygon points="30,0 55,20 55,60 30,80 5,60 5,20" fill="#60afff" opacity="0.15"/>
+    <polygon points="30,5 52,22 52,58 30,75 8,58 8,22" fill="none" stroke="#60afff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="30" y1="5" x2="30" y2="75" stroke="#60afff" stroke-width="0.8" opacity="0.4"/>
+    <line x1="8" y1="22" x2="52" y2="58" stroke="#60afff" stroke-width="0.8" opacity="0.3"/>
+    <line x1="52" y1="22" x2="8" y2="58" stroke="#60afff" stroke-width="0.8" opacity="0.3"/>
+  </g>
+
+  <!-- Small gold crystal cluster (bottom right) -->
+  <g transform="translate(720, 500)" filter="url(#glow)">
+    <polygon points="20,0 35,15 35,45 20,60 5,45 5,15" fill="#ffb300" opacity="0.2"/>
+    <polygon points="20,3 33,17 33,43 20,57 7,43 7,17" fill="none" stroke="#ffb300" stroke-width="1.5" opacity="0.8"/>
+  </g>
+
+  <!-- Light atmosphere overlay -->
+  <rect x="400" y="0" width="400" height="600" fill="#1a1205" opacity="0.15"/>
+</svg>

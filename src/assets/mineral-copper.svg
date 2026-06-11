@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Copper gradient - reddish-brown metallic -->
+    <linearGradient id="copperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9800"/>
+      <stop offset="30%" stop-color="#e65100"/>
+      <stop offset="60%" stop-color="#d84315"/>
+      <stop offset="100%" stop-color="#6d4c41"/>
+    </linearGradient>
+    <!-- Copper wire shine -->
+    <radialGradient id="copperShine" cx="40%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#ffe0b2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d84315" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Wire coil pattern -->
+    <pattern id="wirePattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="4" fill="#bf360c" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad3)"/>
+
+  <!-- Copper coil/spool -->
+  <g>
+    <!-- Back coil layers (layered effect) -->
+    <circle cx="200" cy="200" r="110" fill="#8d6e63" opacity="0.4"/>
+    <circle cx="200" cy="200" r="95" fill="#a1887f" opacity="0.5"/>
+    
+    <!-- Main coil front -->
+    <circle cx="200" cy="200" r="85" fill="url(#copperGrad)"/>
+    
+    <!-- Spiral wire coil texture -->
+    <circle cx="200" cy="200" r="85" fill="url(#wirePattern)"/>
+    
+    <!-- Highlight on top-left -->
+    <ellipse cx="160" cy="160" rx="50" ry="45" fill="url(#copperShine)"/>
+    
+    <!-- Wire strands visible on edge -->
+    <g stroke="#ff6f00" stroke-width="1.5" opacity="0.7">
+      <path d="M 120,200 Q 140,180 160,190"/>
+      <path d="M 115,210 Q 135,195 155,205"/>
+      <path d="M 280,200 Q 260,180 240,190"/>
+      <path d="M 285,210 Q 265,195 245,205"/>
+    </g>
+    
+    <!-- Center hole -->
+    <circle cx="200" cy="200" r="30" fill="#1a1a1a" opacity="0.8"/>
+    <circle cx="200" cy="200" r="28" fill="#0d0d0d"/>
+    
+    <!-- Shine reflection on hole rim -->
+    <ellipse cx="195" cy="195" rx="12" ry="8" fill="#ffb74d" opacity="0.6"/>
+    
+    <!-- Bottom shadow -->
+    <ellipse cx="200" cy="310" rx="95" ry="30" fill="#000000" opacity="0.4"/>
+  </g>
+
+  <!-- Decorative glow lines -->
+  <g stroke="#ff6f00" stroke-width="1" opacity="0.4" fill="none">
+    <circle cx="200" cy="200" r="75"/>
+    <circle cx="200" cy="200" r="65"/>
+  </g>
+
+  <!-- Text label -->
+  <text x="200" y="360" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ff6f00" text-anchor="middle">COPPER COIL</text>
+</svg>

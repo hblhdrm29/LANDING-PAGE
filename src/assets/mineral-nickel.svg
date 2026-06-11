@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Nickel ore gradient - metallic silvery-green -->
+    <linearGradient id="nickelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="30%" stop-color="#a5d6a7"/>
+      <stop offset="60%" stop-color="#66bb6a"/>
+      <stop offset="100%" stop-color="#2e7d32"/>
+    </linearGradient>
+    <radialGradient id="nickelShine" cx="35%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#66bb6a" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Lighting filter -->
+    <filter id="mineralLight">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feSpecularLighting surfaceScale="5" specularConstant="0.5" specularExponent="20" lighting-color="#fff" in="blur" result="spec">
+        <fePointLight x="-200" y="-200" z="300"/>
+      </feSpecularLighting>
+      <feComposite in="spec" in2="SourceGraphic" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="litPaint"/>
+      <feComposite in="litPaint" in2="SourceGraphic" operator="arithmetic" k1="0" k2="0" k3="1" k4="0"/>
+    </filter>
+  </defs>
+
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)"/>
+
+  <!-- Nickel ore cluster (layered rocks) -->
+  <g filter="url(#mineralLight)">
+    <!-- Main ore body -->
+    <polygon points="100,200 80,280 200,320 280,260 220,140" fill="url(#nickelGrad)"/>
+    <!-- Crystal facets -->
+    <polygon points="100,200 140,180 160,210 140,230" fill="#81c784" opacity="0.9"/>
+    <polygon points="160,210 200,190 230,220 200,240" fill="#66bb6a" opacity="0.95"/>
+    <polygon points="200,240 240,210 280,260 260,280" fill="#4caf50" opacity="0.85"/>
+    <!-- Shine reflection -->
+    <ellipse cx="150" cy="200" rx="40" ry="35" fill="url(#nickelShine)"/>
+    <!-- Shadow depth -->
+    <polygon points="80,280 120,300 200,320 160,305" fill="#1b5e20" opacity="0.4"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="340" rx="120" ry="30" fill="#000000" opacity="0.3"/>
+
+  <!-- Text label -->
+  <text x="200" y="390" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#a5d6a7" text-anchor="middle">NICKEL ORE</text>
+</svg>
